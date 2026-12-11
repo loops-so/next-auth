@@ -29,7 +29,7 @@ This login mechanism starts by the user providing their email address at the log
   <RichTabs
     orientation="horizontal"
     tabKey="Resend"
-    defaultValue="resend"
+    defaultValue="forwardemail"
     className="w-full flex flex-col"
   >
     <RichTabs.List className="grid grid-cols-[repeat(auto-fit,140px)] justify-center gap-4">
@@ -42,20 +42,20 @@ This login mechanism starts by the user providing their email address at the log
         <div className="text-sm text-center line-clamp-1">Forward Email</div>
       </RichTabs.Trigger>
       <RichTabs.Trigger
-        value="resend"
+        value="loops"
         orientation="vertical"
         className="!border border-neutral-200 dark:border-neutral-700 aria-selected:!bg-neutral-100 aria-selected:dark:!bg-neutral-950 dark:!bg-neutral-900 !bg-white !h-auto !w-auto !gap-2 !justify-start p-6 px-8 rounded-md outline-none transition-all duration-300 hover:bg-neutral-200 !font-normal"
       >
-        <img className="size-16 dark:bg-[currentColor]" src={`/img/providers/resend.svg`} />
-        <div className="text-sm text-center">Resend</div>
+        <img className="size-16" src={`/img/providers/loops.svg`} />
+        <div className="text-sm text-center">Loops</div>
       </RichTabs.Trigger>
       <RichTabs.Trigger
-        value="sendgrid"
+        value="mailgun"
         orientation="vertical"
         className="!border border-neutral-200 dark:border-neutral-700 aria-selected:!bg-neutral-100 aria-selected:dark:!bg-neutral-950 dark:!bg-neutral-900 !bg-white !h-auto !w-auto !gap-2 !justify-start p-6 px-8 rounded-md outline-none transition-all duration-300 hover:bg-neutral-200 !font-normal"
       >
-        <img className="size-16" src={`/img/providers/sendgrid.svg`} />
-        <div className="text-sm text-center">Sendgrid</div>
+        <img className="size-16" src={`/img/providers/mailgun.svg`} />
+        <div className="text-sm text-center">Mailgun</div>
       </RichTabs.Trigger>
       <RichTabs.Trigger
         value="nodemailer"
@@ -73,21 +73,21 @@ This login mechanism starts by the user providing their email address at the log
         <img className="size-16" src={`/img/providers/postmark.svg`} />
         <div className="text-sm text-center">Postmark</div>
       </RichTabs.Trigger>
-            <RichTabs.Trigger
-        value="loops"
+      <RichTabs.Trigger
+        value="resend"
         orientation="vertical"
         className="!border border-neutral-200 dark:border-neutral-700 aria-selected:!bg-neutral-100 aria-selected:dark:!bg-neutral-950 dark:!bg-neutral-900 !bg-white !h-auto !w-auto !gap-2 !justify-start p-6 px-8 rounded-md outline-none transition-all duration-300 hover:bg-neutral-200 !font-normal"
       >
-        <img className="size-16" src={`/img/providers/loops.svg`} />
-        <div className="text-sm text-center">Loops</div>
+        <img className="size-16 dark:bg-[currentColor]" src={`/img/providers/resend.svg`} />
+        <div className="text-sm text-center">Resend</div>
       </RichTabs.Trigger>
       <RichTabs.Trigger
-        value="mailgun"
+        value="sendgrid"
         orientation="vertical"
         className="!border border-neutral-200 dark:border-neutral-700 aria-selected:!bg-neutral-100 aria-selected:dark:!bg-neutral-950 dark:!bg-neutral-900 !bg-white !h-auto !w-auto !gap-2 !justify-start p-6 px-8 rounded-md outline-none transition-all duration-300 hover:bg-neutral-200 !font-normal"
       >
-        <img className="size-16" src={`/img/providers/mailgun.svg`} />
-        <div className="text-sm text-center">Mailgun</div>
+        <img className="size-16" src={`/img/providers/sendgrid.svg`} />
+        <div className="text-sm text-center">Sendgrid</div>
       </RichTabs.Trigger>
     </RichTabs.List>
   <RichTabs.Content
